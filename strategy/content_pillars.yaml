@@ -1,0 +1,25 @@
+pillars:
+  - id: state_shift
+    title: "تغییر وضعیت شناختی (State-Shifting)"
+    goal: "تبدیل مفاهیم قبالایی به پروتکل‌های عملی تمرکز، شجاعت یا آرامش"
+    recommended_formats: ["Instagram Carousel (7 slides)", "Reel 30s"]
+  - id: balance_tikkun
+    title: "تعادل و اصلاح (Balance & Tikkun)"
+    goal: "نمایش تقابل ستون چپ و راست (مثلاً گبورا ۵ در برابر حسد ۴)"
+    recommended_formats: ["Comparison Carousel", "Tree of Life Diagram Post"]
+  - id: cross_cultural_myth
+    title: "هم‌سنگ‌های اسطوره‌ای (Cross-Cultural Myth)"
+    goal: "مقایسه کهن‌الگوهای مصر، یونان، روم، اسکاندیناوی و هند با استفاده از تصاویر DK"
+    recommended_formats: ["4-Panel Grid Carousel", "Storytelling Thread"]
+  - id: sensory_anchor
+    title: "هم‌افزایی حسی (Sensory Anchoring)"
+    goal: "اتصال رنگ، سنگ، رایحه و گیاه هر کلید به طراحی محیط کار یا مدیتیشن"
+    recommended_formats: ["Moodboard Post", "Checklist Slide"]
+  - id: symbol_decode
+    title: "رمزگشایی نمادها (Symbol Decoding)"
+    goal: "آموزش حروف عبری، تاروت و اشکال هندسی (تسرکت، هگزگرام)"
+    recommended_formats: ["Single Deep-Dive Graphic", "Reel Explainer"]
+  - id: shadow_integration
+    title: "شناخت سایه و افراط (Qliphoth / Shadow Work)"
+    goal: "هشدار درباره افراط هر نیرو (مثلاً گولحب به عنوان سایه گبورا)"
+    recommended_formats: ["Hook-Driven Carousel", "Quote Card"]
